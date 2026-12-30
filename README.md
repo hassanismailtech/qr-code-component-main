@@ -18,12 +18,12 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
-![My Screenshot for the QR code component coding challenge]("C:\Users\Hassan Ismail\Dev\qr-code-component-main\images\FireShot Capture - Frontend Mentor - QR code component - [qr-codeh.netlify.app].png")
+![My Screenshot for the QR code component coding challenge]("./images/screenshot-qr-codeh.netlify.app.png")
 
 ### Links
 
-- Live Site URL: [Live Site URL](https://qr-codeh.netlify.app/)
-- Solution URL: [Solution URL](https://github.com/hassanismailtech/qr-code-component-main)
+- Live Site URL: [https://qr-codeh.netlify.app](https://qr-codeh.netlify.app/)
+- Solution URL: [https://github.com/hassanismailtech/qr-code-component-main](https://github.com/hassanismailtech/qr-code-component-main)
 
 ## My process
 
@@ -43,7 +43,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 ### What I learned
 
 ```html
-<h1>Some code I'm proud of</h1>
+<h1>Some code I'm proud of, The custom CSS Variables I was able to set and reuse:</h1>
 ```
 ```css
 :root {
